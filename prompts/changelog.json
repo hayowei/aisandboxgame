@@ -1,6 +1,13 @@
 {
   "zh-CN": [
     {
+      "version": "5.0.0",
+      "date": "2026-12-05",
+      "changes": [
+        "修复已知bug"
+      ]
+    },
+    {
       "version": "4.5.4",
       "date": "2026-06-29",
       "changes": [
@@ -649,6 +656,13 @@
     }
   ],
   "en": [
+    {
+      "version": "5.0.0",
+      "date": "2026-12-05",
+      "changes": [
+        "Fixed known bugs."
+      ]
+    },
     {
       "version": "4.5.4",
       "date": "2026-06-29",

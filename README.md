@@ -12,7 +12,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0-2188ff?style=for-the-badge&logo=gnu&logoColor=white" alt="License: AGPL-3.0"></a>
   <a href="prompts/LICENSE"><img src="https://img.shields.io/badge/Prompts-CC%20BY--NC--SA%204.0-9c7a00?style=for-the-badge&logo=creativecommons&logoColor=white" alt="Prompts: CC BY-NC-SA 4.0"></a>
-  <img src="https://img.shields.io/badge/version-4.5.4-2ea043?style=for-the-badge" alt="Version 4.5.4">
+  <img src="https://img.shields.io/badge/version-5.0.0-2ea043?style=for-the-badge" alt="Version 5.0.0">
 </p>
 
 <p align="center">
