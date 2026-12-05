@@ -1,26 +1,25 @@
 # Prompts & Assets License
 
-> **⚠️ Core Assets Protection**
+The original project material in this directory and its subdirectories is licensed separately from the framework code under **CC BY-NC-SA 4.0 (Attribution-NonCommercial-ShareAlike 4.0 International)**.
 
-All files in this `prompts/` directory — including system prompt `.js` files, world card structure designs (`defaultworldcard.json`), and all related narrative/game-design data — constitute the core "soul" and experiential foundation of this AI game.
+SPDX identifier: `CC-BY-NC-SA-4.0`.
 
-To protect these carefully tuned creative assets while encouraging open-source learning and exchange, all files in this directory are governed by a **separate license** from the rest of the codebase.
+This includes the bundled system prompts, world-card data, and related narrative and game-design materials, including those stored in JavaScript or JSON files. Third-party material, if present, remains subject to its own applicable license.
 
-## License: CC BY-NC-SA 4.0
+## Permissions and conditions
 
-All files in this `prompts/` directory and its subdirectories are licensed under **CC BY-NC-SA 4.0 (Attribution-NonCommercial-ShareAlike 4.0 International)**.
+Under this license, you may share and adapt the licensed material for noncommercial purposes, subject to its terms:
 
-You are free to:
-- **Share** — copy and redistribute the material in any medium or format.
-- **Adapt** — remix, transform, and build upon the material.
+- **Attribution:** Give appropriate credit, link to the license, and indicate changes when required.
+- **NonCommercial:** Do not exercise the licensed rights for purposes primarily intended for commercial advantage or monetary compensation without separate permission, unless an applicable exception or limitation permits the use.
+- **ShareAlike:** When sharing adapted material, use the same license or another license permitted by the license terms.
 
-**Under the following terms:**
-- **Attribution** — You must give appropriate credit, provide a link to the license, and indicate if changes were made.
-- **NonCommercial** — **Absolutely prohibited. You may not use any prompts, settings, or derivative works from this directory for commercial purposes (including but not limited to: paid services, ad-supported websites, or in-app-purchase applications).**
-- **ShareAlike** — If you remix, transform, or build upon the material, you must distribute your contributions under the same CC BY-NC-SA 4.0 license.
+Commercial use of the separately licensed material requires permission from the relevant rights holder unless an applicable legal exception permits the use. The framework itself remains available for commercial use under the AGPL; independently created or appropriately licensed replacement prompts and world settings may be used instead.
 
----
+See [LICENSE](LICENSE) for the full legal text and [LICENSING.md](../LICENSING.md) for the repository-wide licensing scope.
 
-**💡 Summary:** The project code is open-sourced under AGPL-3.0, but the prompts here are for learning, research, and non-commercial sharing only — **no one may use them directly to make money.** If you need to build a commercial product on this framework, you must rewrite **all** system prompts from scratch.
+## 中文说明
 
-**💡 总结：** 项目代码使用 AGPL-3.0 协议开源，但此目录下的提示词仅供学习、研究与交流，**绝对禁止任何人直接套用去赚钱**。如需商业使用本架构，请务必自行重新编写所有系统提示词。
+本目录及其子目录中的项目原创材料采用 CC BY-NC-SA 4.0（署名—非商业性使用—相同方式共享 4.0 国际）协议，与游戏框架代码的 AGPL 授权分开。相关材料可在遵守协议的前提下用于非商业性使用、修改与分享。商业使用须另行取得相关权利人的许可，但适用法律规定的例外或限制除外。游戏框架可按 AGPL 条款商业使用，并可搭配独立创作或已获得适当授权的替代提示词及世界设定。
+
+本说明以正式许可证文本为准，不改变既有授权条款。
